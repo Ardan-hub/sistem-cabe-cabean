@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Kepedasan Fuzzy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h2>🌶️ Sistem Kepedasan Makanan</h2>
+        
+        <div class="form-group">
+            <input type="text" id="makanan" placeholder="Nama Makanan" >
+        </div>
+
+        <div id="wadah-cabai">
+            <div class="cabai-row">
+                <input type="text" class="input-jenis" placeholder="Jenis (Cth: Rawit)" >
+                <input type="number" class="input-shu" placeholder="SHU" >
+                <input type="number" class="input-jumlah" placeholder="Jml" >
+                <button class="btn-hapus" onclick="hapusBaris(this)">X</button>
+            </div>
+        </div>
+
+        <button class="btn-tambah" onclick="tambahBarisCabai()">+ Tambah Cabai Lain</button>
+        <button class="btn-hitung" onclick="hitungKepedasan()">Hitung Kepedasan</button>
+
+        <div class="result-container" id="resultBox">
+            <div class="result-item">🍜 <strong>Makanan:</strong> <span id="resMakanan"></span></div>
+            <div class="result-item">📊 <strong>Total Cabai:</strong> <span id="resJumlah"></span> buah</div>
+            <div class="result-item">🔥 <strong>SHU Gabungan:</strong> <span id="resSHU"></span></div>
+            <div class="result-item">📈 <strong>Skor Akhir:</strong> <span id="resSkor"></span></div>
+            <div class="result-item">🌱 <strong>Hasil:</strong> <span id="resHasil"></span></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

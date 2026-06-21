@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #cc0000;
+}
+
+.result-container {
+    margin-top: 20px;
+    display: none; /* Disembunyikan sebelum dihitung */
+}
+
+.result-item {
+    margin: 8px 0;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.result-item strong {
+    font-weight: 600;
+}
+
+
+.cabai-row {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.cabai-row input {
+    padding: 8px;
+    font-size: 14px;
+}
+
+.input-jenis { flex: 2; }
+.input-shu { flex: 1.5; }
+.input-jumlah { flex: 1; }
+
+.btn-hapus {
+    width: auto;
+    background-color: #555;
+    padding: 8px 12px;
+}
+.btn-hapus:hover { background-color: #333; }
+
+.btn-tambah {
+    background-color: #4CAF50;
+    margin-bottom: 15px;
+}
+.btn-tambah:hover { background-color: #45a049; }
+
+.btn-hitung {
+    background-color: #ff0000;
+}
